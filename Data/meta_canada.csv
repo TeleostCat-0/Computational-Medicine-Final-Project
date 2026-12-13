@@ -1,0 +1,85 @@
+,title,source,task_force,harvesting_time,cohort_time,cohort,post_deployment_time,aggregatebatch,phase,pclm_score,ptsd_diagnosis,date_processed,gender,age_group,label
+GSM2942422,233357,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,27,negative_ptsd,april2014,male,25-30,never
+GSM2942423,233345,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,29,negative_ptsd,april2014,male,18-24,never
+GSM2942424,219083,Peripheral blood,tf 1-10,"march, 2012",pet - march 2012 samples,brig1,15to16,pet_15to16,iii,31,negative_ptsd,july2013,male,25-30,never
+GSM2942425,226141,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,57,positive_ptsd,nov2013,male,31-36,current
+GSM2942426,233564,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,i,47,positive_ptsd,may2014,male,18-24,current
+GSM2942427,212698,Peripheral blood,tf 1-10,"june, 2011",pet- june 2011 samples,brig1,4to7,pet_4to7,ii,20,negative_ptsd,may2013,male,18-24,never
+GSM2942428,219089,Peripheral blood,tf 1-10,"march, 2012",pet - march 2012 samples,brig1,15to16,pet_15to16,iii,22,negative_ptsd,july2013,male,25-30,never
+GSM2942429,227277,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,20,negative_ptsd,nov2013,male,18-24,never
+GSM2942430,233540,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,ii,62,positive_ptsd,april2014,male,31-36,current
+GSM2942431,219080,Peripheral blood,tf 1-10,"march, 2012",pet - march 2012 samples,brig1,15to16,pet_15to16,iii,20,negative_ptsd,july2013,male,25-30,never
+GSM2942432,233761,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,i,21,negative_ptsd,may2014,male,18-24,never
+GSM2942433,233758,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,i,30,negative_ptsd,may2014,male,18-24,never
+GSM2942434,212702,Peripheral blood,tf 1-10,"june, 2011",pet- june 2011 samples,brig1,4to7,pet_4to7,ii,22,negative_ptsd,may2013,male,18-24,never
+GSM2942435,233356,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,33,negative_ptsd,april2014,male,51-60,never
+GSM2942437,233555,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,i,19,negative_ptsd,april2014,male,37-42,never
+GSM2942438,233350,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,21,negative_ptsd,april2014,male,25-30,never
+GSM2942439,219095,Peripheral blood,tf 1-10,"march, 2012",pet - march 2012 samples,brig1,15to16,pet_15to16,iii,53,positive_ptsd,july2013,male,31-36,current
+GSM2942440,233756,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,i,19,negative_ptsd,may2014,male,51-60,never
+GSM2942441,226143,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,21,negative_ptsd,nov2013,male,31-36,never
+GSM2942442,219092,Peripheral blood,tf 1-10,"march, 2012",pet - march 2012 samples,brig1,15to16,pet_15to16,iii,26,negative_ptsd,july2013,male,18-24,never
+GSM2942443,212860,Peripheral blood,tf 1-10,"june, 2011",pet- june 2011 samples,brig1,4to7,pet_4to7,ii,20,negative_ptsd,may2013,male,25-30,never
+GSM2942444,233349,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,38,positive_ptsd,april2014,male,18-24,current
+GSM2942445,212706,Peripheral blood,tf 1-10,"june, 2011",pet- june 2011 samples,brig1,4to7,pet_4to7,ii,47,positive_ptsd,may2013,male,25-30,current
+GSM2942446,212640,Peripheral blood,tf 1-10,"june, 2011",pet- june 2011 samples,brig1,4to7,pet_4to7,ii,21,negative_ptsd,may2013,male,25-30,never
+GSM2942447,233359,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,23,negative_ptsd,april2014,male,25-30,never
+GSM2942448,233338,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,65,positive_ptsd,april2014,male,25-30,current
+GSM2942449,219112,Peripheral blood,tf 1-10,"march, 2012",pet - march 2012 samples,brig1,15to16,pet_15to16,iii,34,positive_ptsd,july2013,male,25-30,current
+GSM2942450,233342,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,29,negative_ptsd,april2014,male,25-30,never
+GSM2942451,227279,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,23,negative_ptsd,nov2013,male,18-24,never
+GSM2942452,227281,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,42,positive_ptsd,nov2013,male,25-30,current
+GSM2942453,227282,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,46,positive_ptsd,nov2013,male,18-24,current
+GSM2942454,212648,Peripheral blood,tf 1-10,"june, 2011",pet- june 2011 samples,brig1,4to7,pet_4to7,ii,21,negative_ptsd,may2013,male,18-24,never
+GSM2942455,226142,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,20,negative_ptsd,nov2013,female,25-30,never
+GSM2942456,225647,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,iii,19,negative_ptsd,nov2013,male,25-30,never
+GSM2942457,227284,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,22,negative_ptsd,nov2013,male,18-24,never
+GSM2942458,227278,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,19,negative_ptsd,nov2013,male,37-42,never
+GSM2942459,233558,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,i,32,negative_ptsd,april2014,male,37-42,never
+GSM2942460,227287,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,26,negative_ptsd,nov2013,male,25-30,never
+GSM2942461,233561,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,i,17,negative_ptsd,may2014,male,37-42,never
+GSM2942462,225653,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,ii,26,negative_ptsd,nov2013,male,31-36,never
+GSM2942463,233571,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,i,50,positive_ptsd,may2014,male,18-24,current
+GSM2942464,219086,Peripheral blood,tf 1-10,"march, 2012",pet - march 2012 samples,brig1,15to16,pet_15to16,iii,45,positive_ptsd,july2013,male,37-42,current
+GSM2942465,227285,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,18,negative_ptsd,nov2013,male,18-24,never
+GSM2942466,212874,Peripheral blood,tf 1-10,"june, 2011",pet- june 2011 samples,brig1,4to7,pet_4to7,ii,25,negative_ptsd,may2013,male,25-30,never
+GSM2942467,233546,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,ii,41,positive_ptsd,april2014,male,31-36,current
+GSM2942468,233341,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,25,negative_ptsd,april2014,male,43-50,never
+GSM2942469,233339,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,36,positive_ptsd,april2014,male,43-50,current
+GSM2942470,233336,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,21,negative_ptsd,april2014,male,18-24,never
+GSM2942471,212652,Peripheral blood,tf 1-10,"june, 2011",pet- june 2011 samples,brig1,4to7,pet_4to7,ii,19,negative_ptsd,may2013,male,25-30,never
+GSM2942472,233352,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,27,negative_ptsd,april2014,male,43-50,never
+GSM2942473,233344,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,18,negative_ptsd,april2014,male,31-36,never
+GSM2942474,226147,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,31,negative_ptsd,nov2013,male,31-36,never
+GSM2942475,225654,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,ii,28,negative_ptsd,nov2013,male,43-50,never
+GSM2942476,233567,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,i,27,negative_ptsd,may2014,male,18-24,never
+GSM2942477,233348,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,17,negative_ptsd,may2014,male,25-30,never
+GSM2942478,233358,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,21,negative_ptsd,april2014,male,25-30,never
+GSM2942479,233340,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,45,positive_ptsd,april2014,male,25-30,current
+GSM2942480,233355,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,44,positive_ptsd,april2014,male,25-30,current
+GSM2942481,227280,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,23,negative_ptsd,nov2013,male,31-36,never
+GSM2942482,212713,Peripheral blood,tf 1-10,"june, 2011",pet- june 2011 samples,brig1,4to7,pet_4to7,ii,19,negative_ptsd,may2013,male,18-24,never
+GSM2942483,225655,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,ii,21,negative_ptsd,nov2013,male,25-30,never
+GSM2942484,219101,Peripheral blood,tf 1-10,"march, 2012",pet - march 2012 samples,brig1,15to16,pet_15to16,iii,22,negative_ptsd,july2013,male,18-24,never
+GSM2942485,226146,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,26,negative_ptsd,nov2013,male,25-30,never
+GSM2942486,233759,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,i,17,negative_ptsd,may2014,male,25-30,never
+GSM2942487,233568,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,i,70,positive_ptsd,may2014,male,31-36,current
+GSM2942488,219104,Peripheral blood,tf 1-10,"march, 2012",pet - march 2012 samples,brig1,15to16,pet_15to16,iii,64,positive_ptsd,july2013,male,31-36,current
+GSM2942489,212864,Peripheral blood,tf 1-10,"june, 2011",pet- june 2011 samples,brig1,4to7,pet_4to7,ii,39,positive_ptsd,may2013,male,43-50,current
+GSM2942490,227286,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,52,positive_ptsd,nov2013,male,43-50,current
+GSM2942491,212656,Peripheral blood,tf 1-10,"june, 2011",pet- june 2011 samples,brig1,4to7,pet_4to7,ii,26,negative_ptsd,may2013,male,25-30,never
+GSM2942492,233569,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,i,19,negative_ptsd,may2014,female,43-50,never
+GSM2942493,233570,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,i,34,positive_ptsd,may2014,male,18-24,current
+GSM2942494,233351,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,20,negative_ptsd,may2014,male,25-30,never
+GSM2942495,233560,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,i,28,negative_ptsd,may2014,male,25-30,never
+GSM2942496,219098,Peripheral blood,tf 1-10,"march, 2012",pet - march 2012 samples,brig1,15to16,pet_15to16,iii,29,negative_ptsd,july2013,male,31-36,never
+GSM2942497,226140,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,ii,38,positive_ptsd,nov2013,male,25-30,current
+GSM2942498,233353,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,37,positive_ptsd,april2014,male,37-42,current
+GSM2942499,212869,Peripheral blood,tf 1-10,"june, 2011",pet- june 2011 samples,brig1,4to7,pet_4to7,ii,61,positive_ptsd,may2013,male,25-30,current
+GSM2942500,233354,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,40,positive_ptsd,april2014,male,18-24,current
+GSM2942501,227283,Peripheral blood,tf 1-11,"june, 2012",val - june 2012 samples,brig2,10to12,val_10to12,i,20,negative_ptsd,nov2013,male,25-30,never
+GSM2942502,219107,Peripheral blood,tf 1-10,"march, 2012",pet - march 2012 samples,brig1,15to16,pet_15to16,iii,22,negative_ptsd,july2013,male,18-24,never
+GSM2942503,212644,Peripheral blood,tf 1-10,"june, 2011",pet- june 2011 samples,brig1,4to7,pet_4to7,ii,18,negative_ptsd,may2013,male,25-30,never
+GSM2942504,233343,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,30,negative_ptsd,april2014,male,25-30,never
+GSM2942505,233760,Peripheral blood,tf 1-11,12-mar,val - all phases,brig2,5to9,val_5to9,i,21,negative_ptsd,may2014,male,25-30,never
+GSM2942506,233360,Peripheral blood,tf 1-11,dec. 2011,val - all phases,brig2,4to7,val_4to7,i,37,positive_ptsd,april2014,male,51-60,current
