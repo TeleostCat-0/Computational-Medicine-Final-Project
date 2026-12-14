@@ -1,0 +1,5 @@
+cohort,GEO,role,N analysed,current PTSD,never / control,prevalence,label source,tissue,"library size, M reads: median [IQR]",demographics in GEO
+"WTC 2017 (GSE97356, training)",GSE97356,Training,279,81,198,0.29,GEO 'ptsd' field: current vs never (42 'past' excluded),blood,21.1 [13.8-28.1],none in GEO
+"WTC 2021 (GSE164877, validation)",GSE164877,Validation (external),224,71,153,0.317,"Self-report PCL-17: >= 44 current, < 44 never",blood,23.0 [18.4-26.2],sex: male 224; race: caucasian 224; PCL-17 median 35 [17-80]
+Marine (GSE64813),GSE64813,Test (exploratory),93,46,47,0.495,"GEO condition: PTSD case vs control, post-deployment samples",human peripheral blood leukocytes,18.7 [18.0-19.5],none in GEO
+Canada (GSE109409),GSE109409,Test (exploratory),84,26,58,0.31,GEO ptsd_diagnosis: positive vs negative,peripheral blood,19.6 [17.5-24.8],"sex: male 82, female 2; age group: 18-24 22, 25-30 34, 31-36 12, 37-42 6, 43-50 7, 51-60 3; PCL-M median 26"

@@ -1,0 +1,90 @@
+key,item,quantity,value,ci_low,ci_high,n,source
+universe_genes,1,Genes after our expression filter (X_train columns),14097,,,,Data/X_train.csv
+kuan_in_universe,1,Kuan 30 genes that pass our expression filter,26,,,30.0,kuan_replication/kuan2017_30gene_list.csv vs Data/X_train.csv
+item1_lists_tested,1,Gene lists compared with Kuan's 30,20,,,,analysis/tables/item1_kuan_overlap.csv
+item1_lists_with_overlap,1,Lists sharing >=1 gene with Kuan's 30,19,,,,analysis/tables/item1_kuan_overlap.csv
+item1_min_bh_q,1,Smallest BH q across lists,9.670564427669557e-16,,,,analysis/tables/item1_kuan_overlap.csv
+item1_union_shared,1,Kuan genes found in any of our lists,"C7orf71, FOXN2, LONP2, MED1, PABPN1, PDXP, RAB6A, SMA5, SMN1, SMN2, SSU72, TXLNB, UST, YOD1",,,14.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::ANOVA: statistic top-50,1,Kuan overlap with ANOVA: statistic top-50 (BH q in ci_high),3,0.00010306467192264253,0.0003435489064088084,50.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::Welch: statistic top-50,1,Kuan overlap with Welch: statistic top-50 (BH q in ci_high),3,0.00010306467192264253,0.0003435489064088084,50.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::Info gain: statistic top-50,1,Kuan overlap with Info gain: statistic top-50 (BH q in ci_high),2,0.0037948957033515124,0.007589791406703025,50.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::ANOVA: Elastic Net top-50,1,Kuan overlap with ANOVA: Elastic Net top-50 (BH q in ci_high),1,0.030913088259781375,0.056205615017784316,17.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::Welch: Elastic Net top-50,1,Kuan overlap with Welch: Elastic Net top-50 (BH q in ci_high),2,0.0004373561367521039,0.0012495889621488684,17.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::Info gain: Elastic Net top-50,1,Kuan overlap with Info gain: Elastic Net top-50 (BH q in ci_high),1,0.08831823701555891,0.09296656527953569,50.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::ANOVA: L2 Logistic Regression top-50,1,Kuan overlap with ANOVA: L2 Logistic Regression top-50 (BH q in ci_high),1,0.08831823701555891,0.09296656527953569,50.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::Welch: L2 Logistic Regression top-50,1,Kuan overlap with Welch: L2 Logistic Regression top-50 (BH q in ci_high),2,0.0037948957033515124,0.007589791406703025,50.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::Info gain: L2 Logistic Regression top-50,1,Kuan overlap with Info gain: L2 Logistic Regression top-50 (BH q in ci_high),1,0.08831823701555891,0.09296656527953569,50.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::ANOVA: Linear SVM top-50,1,Kuan overlap with ANOVA: Linear SVM top-50 (BH q in ci_high),3,0.00010306467192264253,0.0003435489064088084,50.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::Info gain: Linear SVM top-50,1,Kuan overlap with Info gain: Linear SVM top-50 (BH q in ci_high),1,0.08831823701555891,0.09296656527953569,50.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::Welch: Linear SVM top-50,1,Kuan overlap with Welch: Linear SVM top-50 (BH q in ci_high),1,0.08831823701555891,0.09296656527953569,50.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::Info gain: Random Forest top-50,1,Kuan overlap with Info gain: Random Forest top-50 (BH q in ci_high),1,0.08831823701555891,0.09296656527953569,50.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::ANOVA: Random Forest top-50,1,Kuan overlap with ANOVA: Random Forest top-50 (BH q in ci_high),1,0.08831823701555891,0.09296656527953569,50.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::Welch: Random Forest top-50,1,Kuan overlap with Welch: Random Forest top-50 (BH q in ci_high),1,0.08831823701555891,0.09296656527953569,50.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::Info gain: XGBoost top-50,1,Kuan overlap with Info gain: XGBoost top-50 (BH q in ci_high),2,0.0037948957033515124,0.007589791406703025,50.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::Welch: XGBoost top-50,1,Kuan overlap with Welch: XGBoost top-50 (BH q in ci_high),3,4.5015917279398206e-05,0.0003435489064088084,38.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::ANOVA: XGBoost top-50,1,Kuan overlap with ANOVA: XGBoost top-50 (BH q in ci_high),3,0.00010306467192264253,0.0003435489064088084,50.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::Consensus genes (6),1,Kuan overlap with Consensus genes (6) (BH q in ci_high),0,1.0,1.0,6.0,analysis/tables/item1_kuan_overlap.csv
+item1_overlap::Recreation: elastic net kept in >=50% of 100 splits,1,Kuan overlap with Recreation: elastic net kept in >=50% of 100 splits (BH q in ci_high),10,4.8352822138347787e-17,9.670564427669557e-16,75.0,analysis/tables/item1_kuan_overlap.csv
+d::C1orf122::train,2,"Cohen's d current vs never, C1orf122, WTC 2017 (GSE97356, training)",-0.382,-0.635,-0.127,279.0,analysis/tables/item2_consensus_cohens_d.csv
+d::LOC100128176::train,2,"Cohen's d current vs never, LOC100128176, WTC 2017 (GSE97356, training)",0.446,0.178,0.708,279.0,analysis/tables/item2_consensus_cohens_d.csv
+d::NT5M::train,2,"Cohen's d current vs never, NT5M, WTC 2017 (GSE97356, training)",-0.46,-0.721,-0.208,279.0,analysis/tables/item2_consensus_cohens_d.csv
+d::SLC35F1::train,2,"Cohen's d current vs never, SLC35F1, WTC 2017 (GSE97356, training)",0.381,0.101,0.683,279.0,analysis/tables/item2_consensus_cohens_d.csv
+d::L2HGDH::train,2,"Cohen's d current vs never, L2HGDH, WTC 2017 (GSE97356, training)",0.615,0.382,0.875,279.0,analysis/tables/item2_consensus_cohens_d.csv
+d::PCBP2::train,2,"Cohen's d current vs never, PCBP2, WTC 2017 (GSE97356, training)",0.676,0.403,0.945,279.0,analysis/tables/item2_consensus_cohens_d.csv
+d::C1orf122::validation,2,"Cohen's d current vs never, C1orf122, WTC 2021 (GSE164877, validation)",0.102,-0.159,0.371,224.0,analysis/tables/item2_consensus_cohens_d.csv
+d::LOC100128176::validation,2,"Cohen's d current vs never, LOC100128176, WTC 2021 (GSE164877, validation)",-0.065,-0.247,0.221,224.0,analysis/tables/item2_consensus_cohens_d.csv
+d::NT5M::validation,2,"Cohen's d current vs never, NT5M, WTC 2021 (GSE164877, validation)",0.042,-0.262,0.344,224.0,analysis/tables/item2_consensus_cohens_d.csv
+d::SLC35F1::validation,2,"Cohen's d current vs never, SLC35F1, WTC 2021 (GSE164877, validation)",-0.117,-0.34,0.122,224.0,analysis/tables/item2_consensus_cohens_d.csv
+d::L2HGDH::validation,2,"Cohen's d current vs never, L2HGDH, WTC 2021 (GSE164877, validation)",-0.13,-0.368,0.128,224.0,analysis/tables/item2_consensus_cohens_d.csv
+d::PCBP2::validation,2,"Cohen's d current vs never, PCBP2, WTC 2021 (GSE164877, validation)",-0.258,-0.531,0.027,224.0,analysis/tables/item2_consensus_cohens_d.csv
+d::C1orf122::marine,2,"Cohen's d current vs never, C1orf122, Marine (GSE64813)",0.325,-0.063,0.74,93.0,analysis/tables/item2_consensus_cohens_d.csv
+d::LOC100128176::marine,2,"Cohen's d current vs never, LOC100128176, Marine (GSE64813)",0.115,-0.291,0.541,93.0,analysis/tables/item2_consensus_cohens_d.csv
+d::NT5M::marine,2,"Cohen's d current vs never, NT5M, Marine (GSE64813)",-0.517,-0.941,-0.123,93.0,analysis/tables/item2_consensus_cohens_d.csv
+d::SLC35F1::marine,2,"Cohen's d current vs never, SLC35F1, Marine (GSE64813)",-0.277,-0.697,0.123,93.0,analysis/tables/item2_consensus_cohens_d.csv
+d::L2HGDH::marine,2,"Cohen's d current vs never, L2HGDH, Marine (GSE64813)",-0.177,-0.597,0.256,93.0,analysis/tables/item2_consensus_cohens_d.csv
+d::PCBP2::marine,2,"Cohen's d current vs never, PCBP2, Marine (GSE64813)",-0.333,-0.762,0.067,93.0,analysis/tables/item2_consensus_cohens_d.csv
+d::C1orf122::canada,2,"Cohen's d current vs never, C1orf122, Canada (GSE109409)",-0.071,-0.574,0.456,84.0,analysis/tables/item2_consensus_cohens_d.csv
+d::LOC100128176::canada,2,"Cohen's d current vs never, LOC100128176, Canada (GSE109409)",-0.385,-0.787,0.033,84.0,analysis/tables/item2_consensus_cohens_d.csv
+d::NT5M::canada,2,"Cohen's d current vs never, NT5M, Canada (GSE109409)",-0.334,-0.843,0.094,84.0,analysis/tables/item2_consensus_cohens_d.csv
+d::SLC35F1::canada,2,"Cohen's d current vs never, SLC35F1, Canada (GSE109409)",-0.317,-0.765,0.125,84.0,analysis/tables/item2_consensus_cohens_d.csv
+d::L2HGDH::canada,2,"Cohen's d current vs never, L2HGDH, Canada (GSE109409)",-0.013,-0.464,0.449,84.0,analysis/tables/item2_consensus_cohens_d.csv
+d::PCBP2::canada,2,"Cohen's d current vs never, PCBP2, Canada (GSE109409)",-0.026,-0.454,0.399,84.0,analysis/tables/item2_consensus_cohens_d.csv
+item2_flips_2021,2,Consensus genes whose sign reverses in WTC 2021 vs training,6,,,6.0,analysis/tables/item2_consensus_cohens_d.csv
+item2_flips_2021_sig,2,...of which the 2021 CI excludes 0,0,,,6.0,analysis/tables/item2_consensus_cohens_d.csv
+item2_same_sign_marine,2,Consensus genes with the same sign as training in Marine (GSE64813),2,,,6.0,analysis/tables/item2_consensus_cohens_d.csv
+item2_same_sign_canada,2,Consensus genes with the same sign as training in Canada (GSE109409),2,,,6.0,analysis/tables/item2_consensus_cohens_d.csv
+sec55_rho_2021,2,"Notebook 5.5: Spearman rho, training d vs WTC 2021 d (all genes)",-0.2323,,,,Final_CompMed_ANOVA_OUTPUTS.ipynb section 5.5 (output)
+sec55_top100_same_2021,2,Notebook 5.5: top-100 training genes with the same sign in WTC 2021,26,,,100.0,Final_CompMed_ANOVA_OUTPUTS.ipynb section 5.5 (output)
+n::train,3,"N analysed, WTC 2017 (GSE97356, training)",279,,,,Data/y_train.csv
+cases::train,3,"Current PTSD, WTC 2017 (GSE97356, training)",81,,,279.0,Data/y_train.csv
+controls::train,3,"Never/control, WTC 2017 (GSE97356, training)",198,,,279.0,Data/y_train.csv
+libsize::train,3,"Median library size (M reads), WTC 2017 (GSE97356, training)",21.1,13.85,28.06,279.0,Data/GSE97356_RawCounts.csv
+n::validation,3,"N analysed, WTC 2021 (GSE164877, validation)",224,,,,Data/y_validation.csv
+cases::validation,3,"Current PTSD, WTC 2021 (GSE164877, validation)",71,,,224.0,Data/y_validation.csv
+controls::validation,3,"Never/control, WTC 2021 (GSE164877, validation)",153,,,224.0,Data/y_validation.csv
+libsize::validation,3,"Median library size (M reads), WTC 2021 (GSE164877, validation)",22.97,18.39,26.24,224.0,Data/GSE164877_RawCounts.csv
+n::marine,3,"N analysed, Marine (GSE64813)",93,,,,Data/y_marine.csv
+cases::marine,3,"Current PTSD, Marine (GSE64813)",46,,,93.0,Data/y_marine.csv
+controls::marine,3,"Never/control, Marine (GSE64813)",47,,,93.0,Data/y_marine.csv
+libsize::marine,3,"Median library size (M reads), Marine (GSE64813)",18.67,17.97,19.5,93.0,Data/GSE64813_RAW_COUNT_MATRIX.txt
+n::canada,3,"N analysed, Canada (GSE109409)",84,,,,Data/y_canada.csv
+cases::canada,3,"Current PTSD, Canada (GSE109409)",26,,,84.0,Data/y_canada.csv
+controls::canada,3,"Never/control, Canada (GSE109409)",58,,,84.0,Data/y_canada.csv
+libsize::canada,3,"Median library size (M reads), Canada (GSE109409)",19.59,17.47,24.84,84.0,Data/GSE109409_counts.csv
+item4_leaky_auroc,4,"Replication AUROC, genes selected before splitting: median [5-95%] over 100 splits",0.802,0.717,0.861,100.0,analysis/tables/item4_selection_before_split_paired.csv
+item4_honest_auroc,4,"Replication AUROC, genes selected inside discovery (same 100 splits)",0.64,0.551,0.723,100.0,kuan_replication/results_v4/phase2_splits.csv
+item4_leak_gain,4,Paired AUROC gain from selecting before splitting: median [5-95%],0.157,0.083,0.241,100.0,analysis/tables/item4_selection_before_split_paired.csv
+item4_leak_wins,4,Splits where leaky AUROC > honest AUROC,100,,,100.0,analysis/tables/item4_selection_before_split_paired.csv
+item4_wilcoxon_p,4,"Wilcoxon signed-rank p, leaky vs honest",3.89e-18,,,100.0,analysis/tables/item4_selection_before_split_paired.csv
+item4_leaky_phase1,4,Leaky replication AUROC on the Phase 1 split (seed 42); honest = 0.593,0.754,,,,analysis/tables/item4_selection_before_split.csv
+item4_n_selected_all,4,DE genes (FDR<0.05) when DESeq2 is run on all 282,1763,,,282.0,analysis/tables/item4_selection_before_split_meta.json
+item4_leaky_n_enet,4,"Genes kept by elastic net, leaky run: median",1205.0,,,100.0,analysis/tables/item4_selection_before_split_paired.csv
+kuan30_2021_auc_min,4,"WTC 2021 AUROC, 30-gene models: lowest (frozen Kuan model (gene body) AUROC)",0.432,,,226.0,kuan_replication/results_v4/kuan_30gene_transfer.csv
+kuan30_2021_auc_max,4,"WTC 2021 AUROC, 30-gene models: highest (frozen exon model AUROC)",0.461,,,226.0,kuan_replication/results_v4/kuan_30gene_transfer.csv
+kuan30_2021_frozen_ci,4,"WTC 2021 AUROC, frozen gene-body model, with 95% CI",0.432,0.353,0.51,226.0,kuan_replication/results_v4/kuan_30gene_transfer.csv
+kuan_n_perm,4,Permutations in the recreation (full pipeline incl. DESeq2 rerun per shuffle),100,,,,kuan_replication/v4-ptsd-biomarkers.ipynb config; results_v4/phase4_permutations.csv
+kuan_perm_p_within,4,"Permutation p, replication split",0.05,,,100.0,kuan_replication/results_v4/final_kuan_vs_us.csv
+kuan_perm_p_external,4,"Permutation p, WTC 2021",0.416,,,100.0,kuan_replication/results_v4/final_kuan_vs_us.csv
+kuan_lr_included,4,Logistic regression in recreation?,Yes: elastic-net logistic regression is the recreation's only classifier; the 30-gene refit uses L2 logistic regression (C=1); repo models also include L2 logistic regression,,,,kuan_replication/v4-ptsd-biomarkers.ipynb; kuan_replication/scripts/kuan_30gene_transfer.py; models/
+kuan_rep_auroc,4,Recreation Phase 1: Replication AUROC [95% CI],0.593,0.46,0.711,,kuan_replication/results_v4/final_kuan_vs_us.csv
+kuan_ext2021_auroc,4,Recreation Phase 1: Outside cohort (2021) AUROC,0.504,0.423,0.586,,kuan_replication/results_v4/final_kuan_vs_us.csv

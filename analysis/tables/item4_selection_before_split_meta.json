@@ -1,0 +1,8 @@
+{
+ "n_samples": 282,
+ "n_current": 81,
+ "genes_tested": 15319,
+ "n_selected_all": 1763,
+ "feature_mode": "FDR<0.05",
+ "minutes": 19.6
+}

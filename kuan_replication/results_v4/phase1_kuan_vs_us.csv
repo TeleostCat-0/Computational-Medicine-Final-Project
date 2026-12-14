@@ -1,0 +1,20 @@
+Step,Kuan 2017,v4 (this notebook)
+Discovery / replication N,195 / 87,195 / 87
+Genes tested,"15,192","15,319"
+Covariates,"age, race, 5 methylation cell fractions",5 RNA markers cell scores
+"DE genes, FDR<0.05",448,1028
+% up among DE,~50 ('approx. equal'),62
+Replicated (p<0.05 in replication),99,252
+LFC rho discovery vs replication (all / DE),0.557 / 0.811,0.510 / 0.744
+Sign agreement (all / DE),72.8% / 96.0%,70.5% / 90.3%
+Highlighted genes in DE list,5/5,"4/5 ['FKBP5', 'NDUFA1', 'SNORD54', 'SNORD46']"
+Elastic-net features,448 DE genes,1028 (FDR<0.05)
+Genes with non-zero weight,30,1027
+"Genes / replication AUROC, 1se rule",—,"524 / 0.621 [0.492, 0.740]"
+Replication AUROC [95% CI],0.764,"0.593 [0.460, 0.711]"
+Single best gene AUROC,0.640,0.623 (CEBPB)
+Se / Sp at fixed 0.200,0.917 / 0.508,0.600 / 0.468
+Se / Sp at replication-Youden (optimistic),0.875 / 0.651,0.960 / 0.306
+Se / Sp at discovery-Youden (honest),—,0.480 / 0.581
+Past vs current score p,0.342,0.464
+Past vs never score p,<0.01,0.476

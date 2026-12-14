@@ -1,0 +1,5 @@
+cohort,n,missing genes,frozen Kuan model (gene body) AUROC,95% CI,frozen exon model AUROC,refit on 30 genes AUROC
+2017 all 282 (in-sample for Kuan),282,0,0.853,"[0.795, 0.904]",0.74,0.8
+2021 PCL>=44,226,0,0.432,"[0.353, 0.510]",0.461,0.447
+Marine,94,4,0.516,"[0.405, 0.632]",0.534,0.525
+Canada,85,0,0.482,"[0.353, 0.614]",0.522,0.492
